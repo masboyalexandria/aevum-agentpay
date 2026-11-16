@@ -1,0 +1,9 @@
+# Foundry
+cache/
+out/
+broadcast/
+*.log
+
+# Secrets — never commit keys, even testnet keys
+.env
+*.key
