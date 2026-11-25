@@ -7,3 +7,17 @@ broadcast/
 # Secrets — never commit keys, even testnet keys
 .env
 *.key
+
+# Demo video build intermediates (25 Nov 2026) — the deliverables
+# demo/aevum-agentpay-demo.mp4 + demo/narration-script.md stay tracked
+demo/frames/
+demo/narration/
+demo/*.out
+demo/*.log
+demo/*.txt
+demo/*.m4a
+demo/*.mp3
+demo/build_frames.py
+demo/video_concat.txt
+demo/audio_concat.txt
+demo/silence06.mp3
