@@ -38,7 +38,7 @@ Starter-kit "Before you submit" checklist (all satisfied unless noted):
 - No private keys, `.env` files or API keys in the repo or its commit history. ✅
 - A stranger can run the project from the README. ✅ (`forge test`, Docker)
 - Contracts and payments are on Aevum testnet, not another network. ✅ (chain 44005)
-- The demo link works without logging in. ⚠️ See "Demo video" — URL pending YouTube upload.
+- The demo link works without logging in. ✅ https://www.youtube.com/watch?v=urdOAv3UoCY (unlisted, 25 Nov 2026)
 - Every team member is listed and registered. ✅ (solo)
 - The repo has an open-source license (MIT), and reused templates are credited. ✅
 
@@ -125,9 +125,8 @@ Branch: `master`. License: MIT.
 ### Demo video
 
 ```
-⚠️ URL PENDING — upload required before submitting.
+https://www.youtube.com/watch?v=urdOAv3UoCY (unlisted, uploaded 25 Nov 2026)
 Local file: demo/aevum-agentpay-demo.mp4 (2:02, 1280x720 H.264 + AAC, 2.4 MB)
-Plan: upload to YouTube as UNLISTED, paste the watch URL here.
 Narration script: demo/narration-script.md
 ```
 
@@ -225,9 +224,10 @@ can add capped agent payments to their own apps.
 
 ## How to submit (the actual submit step — not done yet)
 
-1. **Upload the demo video first:** `demo/aevum-agentpay-demo.mp4` → YouTube
-   as **unlisted** (account: masboyalexandria). Paste the watch URL into the
-   "Demo video" field above. This is the one open item.
+1. **Upload the demo video first:** ✅ DONE 25 Nov 2026 — `demo/aevum-agentpay-demo.mp4`
+   uploaded to YouTube as **unlisted** (account: masboyalexandria):
+   https://www.youtube.com/watch?v=urdOAv3UoCY — already in the
+   "Demo video" field above.
 2. Log in to DoraHacks as **masboyalexandria** (already registered solo for
    this challenge, 17 Nov 2026).
 3. Open https://dorahacks.io/hackathon/qday/detail → **Submit BUIDL** (the
