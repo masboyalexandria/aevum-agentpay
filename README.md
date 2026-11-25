@@ -76,10 +76,12 @@ payments, and any "agent with a company card" workflow.
   `https://rpc-test.qday.info`, explorer `https://explorer-test.qday.info`.
 - **Token:** tUSD8 — `0x456569838f1d43009A91ebA4263147Afd7233483` (6 decimals),
   the native testnet stablecoin the vault holds and pays out.
-- **Deployment:** milestone 2 (see plan below) — the vault will be deployed
-  and source-verified on the Blockscout explorer, and the demo will link the
-  live transactions (fund → createSession → pay → revoke) as verifiable
-  on-chain proof.
+- **Deployment:** live since 22 Nov 2026 — vault
+  `0xa955AbFF336C03E4896294261EEDc0D753657B33` on chain 44005, full record in
+  [`DEPLOYMENT.md`](DEPLOYMENT.md) and the submission package
+  [`SUBMISSION.md`](SUBMISSION.md). (Explorer source verification is not
+  working yet per the official starter kit, so the vault address + the exact
+  deploy commit are shared instead.)
 
 ## Run it
 
@@ -108,18 +110,22 @@ forge script script/Deploy.s.sol \
 
 - [x] **M1 — Foundation (17 Nov):** testnet research, vault contract,
       26-test suite, deploy script, Dockerfile, README.
-- [ ] **M2 — Testnet deployment (by 24 Nov):** faucet-fund a dedicated
-      testnet wallet, deploy + verify the vault on the explorer, obtain
-      tUSD8 (Q-Swap), run the full scenario on-chain (fund → session →
-      payments → revoke) and record the tx hashes.
-- [ ] **M3 — Agent demo script (by 1 Dec):** a small off-chain agent runner
-      that holds only the session key and pays per simulated API call,
-      printing explorer links per payment; graceful handling of cap/budget/
-      expiry rejections.
-- [ ] **M4 — Docs & demo video (by 8 Dec):** architecture write-up,
-      prize-use plan, 3–5 minute pitch + demo video walking the live flow.
-- [ ] **M5 — Submission (by 10 Dec):** public GitHub repo, DoraHacks
-      submission package, buffer day before the deadline.
+- [x] **M2 — Testnet deployment (done 22 Nov):** faucet-funded a dedicated
+      testnet wallet, deployed the vault on the explorer, obtained tUSD8
+      (Q-Swap), ran the full scenario on-chain (fund → session →
+      payments → revoke) and recorded the tx hashes — see `DEPLOYMENT.md`.
+- [x] **M3 — Agent demo script (done 22 Nov):** the scenario script
+      (`script/Scenario.s.sol`) holds only the session key and pays per
+      simulated API call, printing explorer links per payment; cap/budget/
+      expiry rejections are covered by the test suite and the revert proofs
+      in `demo/DemoReverts.s.sol`.
+- [~] **M4 — Docs & demo video (by 8 Dec):** architecture write-up,
+      prize-use plan, demo video — video done 25 Nov (`demo/`,
+      2:02); submission documentation is `SUBMISSION.md`.
+- [ ] **M5 — Submission (by 10 Dec):** public GitHub repo ✅, DoraHacks
+      submission package (`SUBMISSION.md`), buffer day before the deadline.
+      One open item: upload the demo video to YouTube (unlisted) for the
+      video-URL field.
 
 ## Prize-use plan (summary)
 
