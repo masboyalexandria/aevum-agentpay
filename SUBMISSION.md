@@ -6,9 +6,9 @@
 **Prizes:** $1,500 USDT total — 1st $800, 2nd $500, 3rd $200.
 **Team:** solo — masboyalexandria (registered solo on DoraHacks, 17 Nov 2026).
 
-This file is the complete, ready-to-paste submission content. **Nothing has been
-submitted yet** — the actual submit step is a form fill on the DoraHacks portal
-(see "How to submit" below).
+This file is the complete submission content. **Submitted 25 Nov 2026** —
+DoraHacks Build https://dorahacks.io/build/51864, track Native AI
+Assistants, status Under Review (see "Submission record" below).
 
 ## What the challenge requires (from the official DoraHacks page)
 
@@ -222,7 +222,11 @@ vault, a simple owner dashboard (fund / create session / revoke with live
 spend charts), and an open-source session-key SDK so other Aevum builders
 can add capped agent payments to their own apps.
 
-## How to submit (the actual submit step — not done yet)
+## Submission record
+
+Submitted 25 Nov 2026 — DoraHacks Build https://dorahacks.io/build/51864
+(track Native AI Assistants, status Under Review). The steps below are the
+record of how the submission was completed.
 
 1. **Upload the demo video first:** ✅ DONE 25 Nov 2026 — `demo/aevum-agentpay-demo.mp4`
    uploaded to YouTube as **unlisted** (account: masboyalexandria):
