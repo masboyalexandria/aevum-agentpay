@@ -19,6 +19,16 @@ The agent's key can do exactly one thing — call `pay`. It cannot withdraw the
 vault balance, raise its own limits, or extend its own lifetime. Every payment
 emits an on-chain event, giving the owner a complete, verifiable audit trail.
 
+## Judge quick links
+
+| | |
+| --- | --- |
+| 🎬 Demo video (2:02) | https://www.youtube.com/watch?v=urdOAv3UoCY |
+| 🏆 DoraHacks submission | https://dorahacks.io/build/51864 — track "Native AI Assistants", submitted 25 Nov 2026 |
+| ⛓️ Live vault (Aevum testnet, chain 44005) | `0xa955AbFF336C03E4896294261EEDc0D753657B33` — [explorer](https://explorer-test.qday.info/address/0xa955AbFF336C03E4896294261EEDc0D753657B33) |
+| 🧪 Tests | 26/26 passing — run `forge test` (or `docker run --rm agentpay`) |
+| 📋 On-chain proof | Full scenario transaction trail in [SUBMISSION.md](SUBMISSION.md) · deployment record in [DEPLOYMENT.md](DEPLOYMENT.md) |
+
 ## The payment scenario
 
 > **An AI research agent pays per API call from a capped budget.**
@@ -77,7 +87,8 @@ payments, and any "agent with a company card" workflow.
 - **Token:** tUSD8 — `0x456569838f1d43009A91ebA4263147Afd7233483` (6 decimals),
   the native testnet stablecoin the vault holds and pays out.
 - **Deployment:** live since 22 Nov 2026 — vault
-  `0xa955AbFF336C03E4896294261EEDc0D753657B33` on chain 44005, full record in
+  [`0xa955AbFF336C03E4896294261EEDc0D753657B33`](https://explorer-test.qday.info/address/0xa955AbFF336C03E4896294261EEDc0D753657B33)
+  on chain 44005, full record in
   [`DEPLOYMENT.md`](DEPLOYMENT.md) and the submission package
   [`SUBMISSION.md`](SUBMISSION.md). (Explorer source verification is not
   working yet per the official starter kit, so the vault address + the exact
@@ -106,7 +117,7 @@ forge script script/Deploy.s.sol \
   --broadcast
 ```
 
-## Milestone plan to submission (deadline 11 Dec 2026, 08:00 UTC)
+## Status & milestones (deadline 11 Dec 2026, 08:00 UTC — submitted 25 Nov 2026)
 
 - [x] **M1 — Foundation (17 Nov):** testnet research, vault contract,
       26-test suite, deploy script, Dockerfile, README.
@@ -119,13 +130,14 @@ forge script script/Deploy.s.sol \
       simulated API call, printing explorer links per payment; cap/budget/
       expiry rejections are covered by the test suite and the revert proofs
       in `demo/DemoReverts.s.sol`.
-- [~] **M4 — Docs & demo video (by 8 Dec):** architecture write-up,
-      prize-use plan, demo video — video done 25 Nov (`demo/`,
-      2:02); submission documentation is `SUBMISSION.md`.
-- [ ] **M5 — Submission (by 10 Dec):** public GitHub repo ✅, DoraHacks
-      submission package (`SUBMISSION.md`), buffer day before the deadline.
-      One open item: upload the demo video to YouTube (unlisted) for the
-      video-URL field.
+- [x] **M4 — Docs & demo video (done 25 Nov):** architecture write-up
+      (this README), prize-use plan, demo video live on YouTube
+      (https://www.youtube.com/watch?v=urdOAv3UoCY, 2:02); submission
+      documentation is `SUBMISSION.md`.
+- [x] **M5 — Submission (done 25 Nov 2026):** public GitHub repo ✅,
+      submitted on DoraHacks — Build
+      https://dorahacks.io/build/51864, track Native AI Assistants,
+      status Under Review.
 
 ## Prize-use plan (summary)
 
