@@ -258,3 +258,10 @@ is the outline for that call.
 - Official starter kit (tracks, "Submitting your project", pre-submit
   checklist, explorer-verification note):
   https://aevum-starter-kit.vercel.app/docs (read 25 Nov 2026)
+
+## Fresh evidence added 8 Dec 2026 (for BUIDL update before 11 Dec 08:00 UTC)
+
+Full scenario re-run on the live vault + both failure proofs live — tx hashes and
+final balances in DEPLOYMENT.md ("Fresh verification run — 8 Dec 2026").
+Unit suite re-run 8 Dec 2026: 26/26 passed. Paste-ready BUIDL update text:
+`~/workspace/sweep-8des-penjuru/dorahacks-encode/aevum-qday/BUIDL-UPDATE.md`.
